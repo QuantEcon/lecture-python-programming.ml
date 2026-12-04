@@ -45,8 +45,8 @@ Anaconda-യിൽ ഉള്ളവ കൂടാതെ, ഈ lecture-ന് താ
 ```{code-cell} ipython3
 :tags: [hide-output]
 
-!pip install --upgrade wbgapi
-!pip install --upgrade yfinance
+!pip install wbgapi
+!pip install yfinance
 ```
 
 ## Overview
